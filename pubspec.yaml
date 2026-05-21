@@ -1,4 +1,4 @@
-name: fake_store_app
+name: atv_flutter8
 description: Aplicação Flutter com consumo de Fake API e navegação entre telas.
 publish_to: 'none'
 version: 1.0.0+1
